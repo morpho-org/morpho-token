@@ -130,7 +130,7 @@ invariant totalSupplyIsSumOfVirtualVotingPower()
             requireInvariant zeroAddressNoVotingPower();
             requireInvariant totalSupplyIsSumOfBalances();
             requireInvariant balancesLTEqTotalSupply();
-        
+
             // Safe requires because the proxy contract should be initialized right after construction.
             require totalSupply() == 0;
             require forall mathint account. sumOfVotes[account] == 0;
